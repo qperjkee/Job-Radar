@@ -1,0 +1,6 @@
+{
+  "start.welcome": "Hi! I'm Job Radar. I'll find jobs that match your profile and location.",
+  "common.done": "Done",
+  "sources.title": "Choose job sources:",
+  "job.match_score": "{score}/100"
+}
