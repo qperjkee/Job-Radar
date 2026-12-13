@@ -1,0 +1,21 @@
+# Source registry. Each source = one adapter class + one entry here.
+# method: rss | api | html | email
+# Entries are a starting point (see PROJECT_CONTEXT.md, section 3.1); not final.
+
+- id: dou
+  name: DOU
+  countries: [UA]
+  remote: true
+  method: rss
+
+- id: djinni
+  name: Djinni
+  countries: [UA]
+  remote: true
+  method: html
+
+- id: profesia_sk
+  name: Profesia.sk
+  countries: [SK]
+  remote: false
+  method: html  # TODO: check whether an RSS feed exists
